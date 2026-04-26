@@ -1,7 +1,4 @@
 # Binaries
-monitor
-downtime-monitor
-monitor_new
 
 # Logs
 *.log
