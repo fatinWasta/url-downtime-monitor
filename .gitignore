@@ -1,0 +1,10 @@
+# Binaries
+monitor
+downtime-monitor
+monitor_new
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store

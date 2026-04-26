@@ -1,0 +1,10 @@
+[
+  {
+    "label": "GOOGLE",
+    "url": "https://www.google.com"
+  },
+  {
+    "label": "LOCAL_TEST",
+    "url": "http://localhost:12345"
+  }
+]
