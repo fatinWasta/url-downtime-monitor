@@ -1,5 +1,7 @@
 # macOS URL Downtime Monitor
 
+<img width="381" height="272" alt="Screenshot 2026-04-26 at 20 27 47" src="https://github.com/user-attachments/assets/83b923c5-95ba-487e-a413-76630e9d59a2" />
+
 A lightweight, concurrent command-line tool written in Go that monitors the health of various web environments (PROD, QA, UAT) and triggers native macOS notifications when a site goes down or recovers.
 
 This project was built as a learning exercise for Go, demonstrating concurrency (Goroutines/Channels), JSON parsing, CLI flag handling, system command execution (`osascript`), and graceful shutdowns.
